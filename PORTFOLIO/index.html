@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <!-- Replace src with your actual logo image -->
+      <img src="Logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+      <div class="logo-placeholder" style="display:none">
+        <span>LOGO</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="photo-frame">
+        <!-- Replace src with your actual photo -->
+        <img src="Profile.png" alt="Profile Photo" class="profile-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+        <div class="photo-placeholder" style="display:none">
+          <span>Your Photo Here</span>
+        </div>
+      </div>
+      <div class="hero-text">
+        <p class="hero-label">Hello, I'm</p>
+        <h1 class="hero-name">Engr. John Ronald Rodriguez</h1>
+        <p class="hero-role">Full Stack Developer &amp; Graphic Designer</p>
+        <p class="hero-bio">
+          Not just a developer, not just a designer — I’m the bridge between both.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">View My Work</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">A little about me</h2>
+          <p>
+            I'm a developer-designer who turns ideas into impactful digital experiences. From backend logic to visual identity, I craft solutions that are efficient, intuitive, and visually compelling.
+          </p>
+          <p>
+            I graduated with a degree Bachelor of Science in Computer Engineering. I've been practicing and accepting freelance jobs in Graphic Designing since 2021.
+          </p>
+        </div>
+        <div class="skills-column">
+          <h3>Skills &amp; Tools</h3>
+          <ul class="skill-list">
+            <li>
+              <strong>Frontend Development</strong><br/>
+              (HTML5, CSS, JavaScript, React/Next,js, Responsive Design)</li>
+            <li>
+              <strong>Backend Development</strong><br/>
+              (Node.js/Express.js, REST APIs, Authentication, Database Integration)</li>
+            <li>
+              <strong>Database</strong><br/>
+              (MySQL/PostgreSQL, MongoDB, Cloud Database/Storage)</li>
+            <li>
+              <strong>Graphic Design</strong><br/>
+              (Adobe Photoshop, Canva/Figma/Kittl, Branding & Identity Design, Layout & Composition, Typography)</li>
+            <li>
+              <strong>Tools</strong><br/>
+              (Github, Netlify, Visual Studio Code)
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">02 — Work</div>
+      <h2 class="section-title">Selected Projects</h2>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="web-app">Web Application</button>
+        <button class="tab" data-filter="api">API</button>
+        <button class="tab" data-filter="ui-ux">UI / UX</button>
+        <button class="tab" data-filter="graphic design">Graphic Design</button>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="project-grid" id="projectGrid">
+
+        <!-- =============================================
+             HOW TO ADD A PROJECT:
+             1. Copy one <div class="project-card ..."> block below
+             2. Set data-category to: "web-app", "api", or "ui-ux"
+             3. Replace the image src in .card-img-wrap > img
+             4. Fill in the title and short description
+             5. The href should point to: project.html?id=YOUR_ID
+             6. In projects-data.js, add a matching entry with the same id
+             ============================================= -->
+
+        <!-- TEMPLATE CARD (copy & fill in) -->
+        <a class="project-card" data-category="web-app" href="project.html?id=project-1">
+          <div class="card-img-wrap">
+            <!-- Replace with your project thumbnail -->
+            <img src="assets/projects/CEA Portal/MainPage.png" alt="Project 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web Application</span>
+            <h3 class="card-title">College Portal</h3>
+            <p class="card-desc">All in One College Portal</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="web-app" href="project.html?id=project-2">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Files Inventory/MainInterface.png" alt="Project 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web Application</span>
+            <h3 class="card-title">Files Inventory</h3>
+            <p class="card-desc">Every Files in One Application</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="api" href="project.html?id=project-3">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Finance Tracker/Dashboard.png" alt="Project 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">API</span>
+            <h3 class="card-title">Smart Finance Tracker</h3>
+            <p class="card-desc">AI Assisted Tracking of your Finance</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="api" href="project.html?id=project-4">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Live Trade Chart/Interface1.png" alt="Project 4" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">API</span>
+            <h3 class="card-title">Live Trade Chart</h3>
+            <p class="card-desc">Monitor the Live Market</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="web-app" href="project.html?id=project-5">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Manuscript Inventory/MainDashboard.png" alt="Project 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web Application</span>
+            <h3 class="card-title">Manuscript Inventory</h3>
+            <p class="card-desc">View Every Manuscript in your College</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="web-app" href="project.html?id=project-6">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Schedule Planner/MainInterface.png" alt="Project 6" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">Web Application</span>
+            <h3 class="card-title">Schedule Planner</h3>
+            <p class="card-desc">Handle your Schedule at Ease</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+        <a class="project-card" data-category="api" href="project.html?id=project-7">
+          <div class="card-img-wrap">
+            <img src="assets/projects/Translator/MainInterfacee.png" alt="Project 7" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+            <div class="img-placeholder" style="display:none">
+              <span>Project Image</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <span class="card-category">API</span>
+            <h3 class="card-title">Live Translator</h3>
+            <p class="card-desc">What's Language Barrier?</p>
+            <span class="card-arrow">View Project →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">03 — Contact</div>
+      <div class="contact-inner">
+        <h2 class="section-title">Let's work together</h2>
+        <p class="contact-sub">Have a project in mind or just want to say hi? My inbox is always open.</p>
+        <a href="mailto:jhnrnld.rdrgz@email.com" class="contact-email">jhnrnld.rdrgz@email.com</a>
+        <div class="social-links">
+          <a href="https://github.com/engrnald" target="_blank">GitHub</a>
+          <a href="https://www.linkedin.com/in/rodriguezjhnrnld/" target="_blank">LinkedIn</a>
+          <a href="https://www.facebook.com/johnronald.rodriguez.7" target="_blank">Facebook</a>
+          <a href="https://www.instagram.com/nallldddzzz" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="footer-logo">
+        <img src="Logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"/>
+        <span style="display:none">LOGO</span>
+      </a>
+      <p>© 2026 Engr. Nald All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

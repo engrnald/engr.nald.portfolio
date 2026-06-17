@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="project-page">
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">
+      <img src="Logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+      <div class="logo-placeholder" style="display:none"><span>LOGO</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PROJECT CONTENT (populated by JS) -->
+  <main class="project-detail" id="projectDetail">
+    <div class="container">
+
+      <!-- Back Button -->
+      <a href="index.html#projects" class="back-link">← Back to Projects</a>
+
+      <!-- Header -->
+      <div class="project-header reveal">
+        <span class="card-category" id="proj-category">Category</span>
+        <h1 class="project-title" id="proj-title">College Portal</h1>
+        <p class="project-subtitle" id="proj-subtitle">A short tagline or description of the project.</p>
+        <div class="project-meta" id="proj-meta">
+          <!-- filled by JS: year, role, tech stack -->
+        </div>
+      </div>
+
+      <!-- Hero Image -->
+      <div class="project-hero-img reveal" id="proj-hero-wrap">
+        <img id="proj-hero" src="" alt="Project Hero" onerror="this.parentElement.classList.add('img-error')"/>
+        <div class="hero-img-placeholder"><span>Hero Image</span></div>
+      </div>
+
+      <!-- Overview -->
+      <div class="project-section reveal">
+        <h2 class="section-title-sm">Overview</h2>
+        <p id="proj-overview">
+          This is the full description of the project. Explain what it is, why it was built, and what problem it solves. Write as much detail as you like here.
+        </p>
+      </div>
+
+      <!-- Features -->
+      <div class="project-section reveal">
+        <h2 class="section-title-sm">Key Features</h2>
+        <ul class="feature-list" id="proj-features">
+          <!-- filled by JS -->
+        </ul>
+      </div>
+
+      <!-- Gallery -->
+      <div class="project-section reveal">
+        <h2 class="section-title-sm">Gallery</h2>
+        <div class="project-gallery" id="proj-gallery">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="project-section reveal" id="proj-links-section">
+        <div class="project-links" id="proj-links">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- Nav between projects -->
+      <div class="project-nav reveal" id="proj-nav">
+        <!-- filled by JS -->
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="footer-logo">
+        <img src="Logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline'"/>
+        <span style="display:none">LOGO</span>
+      </a>
+      <p>© 2026 Engr. John Ronald Rodriguez. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="projects-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
